@@ -132,6 +132,7 @@ catalogItems.forEach((item, i) => {
   item.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') openLightbox(i); });
 });
 
+if (lightbox) {
 lbClose.addEventListener('click', closeLightbox);
 lbNext.addEventListener('click',  showNext);
 lbPrev.addEventListener('click',  showPrev);
@@ -146,6 +147,7 @@ document.addEventListener('keydown', e => {
   if (e.key === 'ArrowRight') showNext();
   if (e.key === 'ArrowLeft')  showPrev();
 });
+}
 
 /* ---- Contact Form submission feedback ---- */
 const form = document.getElementById('contactForm');
